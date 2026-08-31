@@ -1,0 +1,12 @@
+{
+  "name": "shieldops-3-fail-demo",
+  "version": "1.0.0",
+  "description": "Demo repository intentionally failing three ShieldOps controls",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "4.21.2"
+  }
+}
